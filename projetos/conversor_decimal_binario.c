@@ -1,3 +1,5 @@
+//Este é um programa que converte números decimais (Isto é, números que utilizamos no dia a dia) para o sistema binário.
+
 #include <stdio.h>
 
 int main()
