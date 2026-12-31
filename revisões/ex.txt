@@ -1,0 +1,55 @@
+## **Revisão — Desafios de C**
+
+Vamos direto aos exercícios que exigem mais raciocínio. Ainda não utilizaremos vetores nem matrizes.
+
+**1. Números primos** FEITO
+
+Leia um número inteiro e determine se ele é primo ou não.
+
+**2. Estatísticas de números** FEITO
+
+Leia 20 números inteiros e apresente:
+
+- O maior número.
+- O menor número.
+- A média dos números.
+	- Quantos são pares e quantos são ímpares.
+
+**3. Caixa eletrônico** FEITO
+
+Leia um valor inteiro que represente um saque e determine quantas notas de R$ 100, R$ 50, R$ 20, R$ 10, R$ 5 e R$ 2 serão necessárias, utilizando a menor quantidade possível de notas.
+
+**4. Tabuada** FEITO
+
+Leia dois números inteiros: início e fim. Exiba as tabuadas de todos os números nesse intervalo, de 1 até 10.
+
+**5. Sistema de votação** FEITO
+
+Uma eleição possui três candidatos. Leia os votos até que seja digitado `0`, que encerra a votação.
+
+Ao final, apresente:
+
+- Total de votos de cada candidato.
+- Total de votos.
+- Candidato vencedor.
+- Quantidade de votos inválidos.
+
+**6. Sequência de Fibonacci**FEITO
+
+Leia um número inteiro `N` e exiba os primeiros `N` termos da sequência de Fibonacci.
+
+Exemplo para `N = 7`:
+
+```
+0 1 1 2 3 5 8
+```
+
+**7. Números perfeitos**FEITO
+
+Leia um número inteiro positivo e determine se ele é perfeito.
+
+Um número perfeito é aquele cuja soma dos divisores positivos, excluindo ele próprio, é igual ao próprio número.
+
+Exemplo: 6 = 1 + 2 + 3.
+
+Resolva na ordem que preferir. Envie um exercício por vez para que eu possa avaliar seu código sem entregar a solução antecipadamente.
